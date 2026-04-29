@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HospitalAppointmentSystem", "HospitalAppointmentSystem\HospitalAppointmentSystem.csproj", "{7600BC70-6FFE-4665-B025-D4047CE24E23}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7600BC70-6FFE-4665-B025-D4047CE24E23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7600BC70-6FFE-4665-B025-D4047CE24E23}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7600BC70-6FFE-4665-B025-D4047CE24E23}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7600BC70-6FFE-4665-B025-D4047CE24E23}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E04B5F1A-4721-429B-A87B-32342920A07A}
+	EndGlobalSection
+EndGlobal

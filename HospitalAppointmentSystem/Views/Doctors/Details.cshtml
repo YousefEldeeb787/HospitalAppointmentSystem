@@ -1,0 +1,25 @@
+﻿@model HospitalAppointmentSystem.Models.Doctor
+
+@{
+    ViewData["Title"] = "Doctor Details";
+}
+
+<h1 class="mb-4 text-center text-info fw-bold">Doctor Details</h1>
+
+<div class="card shadow-lg p-4 rounded-4 mx-auto" style="max-width: 600px;">
+    <dl class="row">
+        <dt class="col-sm-4 fw-bold">Name</dt>
+        <dd class="col-sm-8">@Model.Name</dd>
+
+        <dt class="col-sm-4 fw-bold">Specialization</dt>
+        <dd class="col-sm-8">@Model.Specialization</dd>
+
+        <dt class="col-sm-4 fw-bold">Phone Number</dt>
+        <dd class="col-sm-8">@Model.PhoneNumber</dd>
+    </dl>
+
+    <div class="text-center mt-3">
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning rounded-pill px-4">Edit</a>
+        <a asp-action="Index" class="btn btn-outline-secondary rounded-pill px-4">Back</a>
+    </div>
+</div>

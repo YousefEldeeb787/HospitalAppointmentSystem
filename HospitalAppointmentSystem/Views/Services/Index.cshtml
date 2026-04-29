@@ -1,0 +1,56 @@
+﻿@model IEnumerable<HospitalAppointmentSystem.Models.Service>
+@{
+    ViewData["Title"] = "Services";
+}
+
+<h1 class="mb-4 text-center text-primary fw-bold">Our Services</h1>
+
+<p class="text-end mb-4">
+    <a asp-action="Create" class="btn btn-gradient">+ Add Service</a>
+</p>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info text-center shadow-sm">No services available.</div>
+}
+else
+{
+    <div class="row g-4">
+        @foreach (var service in Model)
+        {
+            <div class="col-md-4">
+                <div class="card service-card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">@service.Name</h5>
+                        <p class="fw-bold">Price: $@service.Price</p>
+                        <div class="d-flex justify-content-between">
+                            <a asp-action="Edit" asp-route-id="@service.Id" class="btn btn-outline-primary btn-sm">Edit</a>
+                            <a asp-action="Delete" asp-route-id="@service.Id" class="btn btn-outline-danger btn-sm">Delete</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+
+<style>
+    .btn-gradient {
+        background: linear-gradient(90deg, #667eea, #764ba2);
+        color: #fff !important;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 25px;
+        transition: 0.3s;
+    }
+    .btn-gradient:hover {
+        opacity: 0.85;
+    }
+    .service-card {
+        border-radius: 15px;
+        transition: transform 0.2s;
+    }
+    .service-card:hover {
+        transform: translateY(-5px);
+    }
+</style>

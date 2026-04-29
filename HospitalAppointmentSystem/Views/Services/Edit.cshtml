@@ -1,0 +1,73 @@
+﻿@model HospitalAppointmentSystem.Models.Service
+
+@{
+    ViewData["Title"] = "Edit Service";
+    // get service names robustly
+    var sNamesObj = ViewBag.ServiceNames;
+    IEnumerable<string> serviceNames;
+    if (sNamesObj is IEnumerable<string> s1) serviceNames = s1;
+    else if (sNamesObj is SelectList sl) serviceNames = sl.Select(i => i.Text);
+    else serviceNames = Enumerable.Empty<string>();
+}
+
+<h1 class="mb-4 text-center text-warning fw-bold">Edit Service</h1>
+
+<div class="card shadow-lg p-4 rounded-4">
+    <form asp-action="Edit" method="post">
+        @Html.AntiForgeryToken()
+        <input type="hidden" asp-for="Id" />
+        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+       
+
+        
+
+        <!-- Service Name -->
+        <div class="mb-3">
+            <label asp-for="Name" class="form-label fw-bold">Service Name</label>
+            <select asp-for="Name" class="form-select rounded-pill">
+                <option value="">-- Select Service --</option>
+                @foreach (var name in ViewBag.ServiceNames as List<string>)
+                {
+                    <option value="@name" selected="@(Model?.Name == name ? "selected" : null)">@name</option>
+                }
+            </select>
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+
+        <!-- Doctor -->
+        <div class="mb-3">
+            <label asp-for="DoctorId" class="form-label fw-bold">Doctor</label>
+            <select asp-for="DoctorId" class="form-select rounded-pill" asp-items="ViewBag.DoctorId">
+                <option value="">-- Select Doctor --</option>
+            </select>
+            <span asp-validation-for="DoctorId" class="text-danger"></span>
+        </div>
+
+        <!-- Patient -->
+        <div class="mb-3">
+            <label asp-for="PatientId" class="form-label fw-bold">Patient</label>
+            <select asp-for="PatientId" class="form-select rounded-pill" asp-items="ViewBag.PatientId">
+                <option value="">-- Select Patient --</option>
+            </select>
+            <span asp-validation-for="PatientId" class="text-danger"></span>
+        </div>
+
+        <!-- Price -->
+        <div class="mb-3">
+            <label asp-for="Price" class="form-label fw-bold"></label>
+            <input asp-for="Price" class="form-control rounded-pill" />
+            <span asp-validation-for="Price" class="text-danger"></span>
+        </div>
+
+
+        <div class="text-center">
+            <button type="submit" class="btn btn-warning rounded-pill px-4">Update</button>
+            <a asp-action="Index" class="btn btn-outline-secondary rounded-pill">Cancel</a>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

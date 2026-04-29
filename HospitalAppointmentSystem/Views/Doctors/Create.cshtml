@@ -1,0 +1,49 @@
+﻿@model HospitalAppointmentSystem.Models.Doctor
+
+@{
+    ViewData["Title"] = "Create Doctor";
+}
+
+<h1 class="mb-4 text-center text-primary fw-bold">Add New Doctor</h1>
+
+<div class="card shadow-lg p-4 rounded-4 mx-auto" style="max-width: 600px;">
+    <form asp-action="Create" method="post">
+        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+        <!-- Name -->
+        <div class="mb-3">
+            <label asp-for="Name" class="form-label fw-bold"></label>
+            <input asp-for="Name" class="form-control rounded-pill" placeholder="Enter Doctor's Name" />
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+
+        <!-- Specialization Dropdown -->
+        <div class="mb-3">
+            <label asp-for="Specialization" class="form-label fw-bold"></label>
+            <select asp-for="Specialization" class="form-select rounded-pill"
+                    asp-items="new SelectList(ViewBag.Specializations)">
+                <option value="">-- Select Specialization --</option>
+            </select>
+            <span asp-validation-for="Specialization" class="text-danger"></span>
+        </div>
+
+        <!-- Phone Number -->
+        <div class="mb-3">
+            <label asp-for="PhoneNumber" class="form-label fw-bold"></label>
+            <input asp-for="PhoneNumber" class="form-control rounded-pill" placeholder="Enter Phone Number" />
+            <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+        </div>
+
+        <!-- Submit -->
+        <div class="text-center">
+            <button type="submit" class="btn btn-primary rounded-pill px-4">Create</button>
+            <a asp-action="Index" class="btn btn-outline-secondary rounded-pill px-4">Cancel</a>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

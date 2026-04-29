@@ -1,0 +1,61 @@
+﻿@model IEnumerable<HospitalAppointmentSystem.Models.ContactMessage>
+
+@{
+    ViewData["Title"] = "Messages";
+}
+
+<h1 class="mb-4 text-center text-primary fw-bold">Messages</h1>
+
+<p class="text-end mb-4">
+    <a asp-action="Create" class="btn btn-gradient">+ Add Message</a>
+</p>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info text-center shadow-sm">No messages found.</div>
+}
+else
+{
+    <div class="row g-4">
+        @foreach (var message in Model)
+        {
+            <div class="col-md-4">
+                <div class="card message-card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">@message.Name</h5>
+                        <p>@message.Message</p>
+                        <div class="d-flex justify-content-between">
+                            <a asp-action="Edit" asp-route-id="@message.Id" class="btn btn-outline-primary btn-sm">Edit</a>
+                            <a asp-action="Delete" asp-route-id="@message.Id" class="btn btn-outline-danger btn-sm">Delete</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+
+
+<style>
+    .btn-gradient {
+        background: linear-gradient(90deg, #667eea, #764ba2);
+        color: #fff !important;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 25px;
+        transition: 0.3s;
+    }
+
+        .btn-gradient:hover {
+            opacity: 0.85;
+        }
+
+    .message-card {
+        border-radius: 15px;
+        transition: transform 0.2s;
+    }
+
+        .message-card:hover {
+            transform: translateY(-5px);
+        }
+</style>

@@ -1,0 +1,66 @@
+﻿@model HospitalAppointmentSystem.Models.DashboardViewModel
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<h1 class="mb-4 text-center text-primary fw-bold">Dashboard</h1>
+
+<!-- 2x2 Stats Cards Layout -->
+<div class="row g-4 mb-5">
+    <!-- Top Row: Doctors & Patients -->
+    <div class="col-md-6">
+        <div class="card shadow-lg rounded-4 border-0 stats-card text-center hover-card">
+            <div class="card-body">
+                <h5 class="fw-bold text-secondary">Doctors</h5>
+                <p class="display-6 text-primary fw-bold">@Model.DoctorsCount</p>
+                <a asp-controller="Doctors" asp-action="Index" class="btn btn-outline-primary btn-sm rounded-pill">View Details</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card shadow-lg rounded-4 border-0 stats-card text-center hover-card">
+            <div class="card-body">
+                <h5 class="fw-bold text-secondary">Patients</h5>
+                <p class="display-6 text-success fw-bold">@Model.PatientsCount</p>
+                <a asp-controller="Patients" asp-action="Index" class="btn btn-outline-success btn-sm rounded-pill">View Details</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mb-5">
+    <!-- Bottom Row: Services & Messages -->
+    <div class="col-md-6">
+        <div class="card shadow-lg rounded-4 border-0 stats-card text-center hover-card">
+            <div class="card-body">
+                <h5 class="fw-bold text-secondary">Services</h5>
+                <p class="display-6 text-warning fw-bold">@Model.ServicesCount</p>
+                <a asp-controller="Services" asp-action="Index" class="btn btn-outline-warning btn-sm rounded-pill">View Details</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card shadow-lg rounded-4 border-0 stats-card text-center hover-card">
+            <div class="card-body">
+                <h5 class="fw-bold text-secondary">Messages</h5>
+                <p class="display-6 text-danger fw-bold">@Model.MessagesCount</p>
+                <a asp-controller="ContactMessages" asp-action="Index" class="btn btn-outline-danger btn-sm rounded-pill">View Details</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Dashboard Styles -->
+<style>
+    .stats-card {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        min-height: 180px;
+    }
+
+    .hover-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+</style>
