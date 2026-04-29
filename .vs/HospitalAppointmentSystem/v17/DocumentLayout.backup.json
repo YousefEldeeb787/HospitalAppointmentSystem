@@ -123,8 +123,7 @@
               "RelativeToolTip": "HospitalAppointmentSystem\\Migrations\\20250916191200_AddContactMessages.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T20:20:29.222Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-29T20:20:29.222Z"
             },
             {
               "$type": "Document",
@@ -136,8 +135,7 @@
               "RelativeToolTip": "HospitalAppointmentSystem\\Migrations\\20250916041253_RemoveAppointments.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T20:20:28.131Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-29T20:20:28.131Z"
             },
             {
               "$type": "Document",
@@ -149,8 +147,7 @@
               "RelativeToolTip": "HospitalAppointmentSystem\\Migrations\\20250916043616_AddBillingTable.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T20:20:27.045Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-29T20:20:27.045Z"
             },
             {
               "$type": "Document",
@@ -162,8 +159,7 @@
               "RelativeToolTip": "HospitalAppointmentSystem\\Migrations\\20250913160703_AddPatientsTable.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T20:20:24.466Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-29T20:20:24.466Z"
             },
             {
               "$type": "Document",
@@ -175,8 +171,7 @@
               "RelativeToolTip": "HospitalAppointmentSystem\\Models\\Patient.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T18:55:29.06Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-16T18:55:29.06Z"
             },
             {
               "$type": "Document",
@@ -188,8 +183,7 @@
               "RelativeToolTip": "HospitalAppointmentSystem\\Migrations\\20250913151025_InitialCreate.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-18T04:47:11.894Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-18T04:47:11.894Z"
             },
             {
               "$type": "Document",
@@ -225,8 +219,7 @@
               "RelativeToolTip": "HospitalAppointmentSystem\\Migrations\\20250915040020_fixsomethings.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T04:00:21.096Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-15T04:00:21.096Z"
             },
             {
               "$type": "Document",
